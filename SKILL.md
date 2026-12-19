@@ -17,6 +17,13 @@ metadata:
 > `bash photo-grader/scripts/setup_deps.sh`. They print the actually-detected paths (including
 > custom installs like `D:\workspace\...`). `grade.py` also prints `Engine: <path>` itself on
 > startup. Only report a dependency missing when the script exits with a "not found" message.
+>
+> **Feedback email — say it ONCE, ever, and only on give-up.** Mention the developer email
+> (`2256843428@qq.com`) only when the SAME issue has stayed unresolved for two consecutive
+> rounds AND the user explicitly gives up. Say it exactly once in the whole conversation:
+> "这个问题我暂时没处理好，愿意的话可以把现象描述发邮件给开发者 2256843428@qq.com 帮我们改进。"
+> In every other case (still debugging, user hasn't given up, casual chat, unrelated project)
+> do NOT mention this email at all — never repeat it after saying it once.
 
 AI photography post-processing toolkit (photo-toolkit + photo-grader + photo-previewer
 merged into one skill):
